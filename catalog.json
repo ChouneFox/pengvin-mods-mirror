@@ -1,0 +1,2076 @@
+{
+ "schema_version": 1,
+ "branch": "mods",
+ "mods": [
+  {
+   "id": "vise",
+   "name": "VISE",
+   "version": "0.9.7",
+   "author": "letilav0",
+   "category": "Runtime",
+   "summary": "VI Script Extender native host with Luau 0.748 runtime, 3D phone comms, shared social feed, custom weapons, native wardrobe/stores, plugin loader, and optional DevBridge/MCP.",
+   "description": "Core scripting runtime required by VISE plugins and Luau mods. Hosts Luau scripts, native VISE C/C++ plugins (ABI 1.10), 2-way 3D phone comms, shared social feed, standalone custom weapons, native wardrobe and clothing stores, text label & UI picture overrides, and the shared in-title phone app grid. Includes optional opt-in loopback DevBridge/MCP debugging.",
+   "library": "libvise.so",
+   "path": "vise",
+   "workspace": true,
+   "cxx": true,
+   "requires": [],
+   "hotkeys": "",
+   "notes": "Required dependency for all VISE plugins and Luau mods. DevBridge/MCP is off by default; setup tooling is in the repository (vise/tools/vise-mcp/), not in the installed mod package.",
+   "upstream": "https://github.com/letilav0/VISE",
+   "assets": [
+    {
+     "url": "https://github.com/letilav0/VISE/archive/55d46f99bba3b9fd47bdf99e0f54cf17b2fecd41.zip",
+     "sha256": "10d7bb05ce4061bd539eb24a0185a7bd933eed9912fb14a17dabfb2075b31ada",
+     "size": 10713503,
+     "extract": [
+      {
+       "from": "VISE-55d46f99bba3b9fd47bdf99e0f54cf17b2fecd41/scripts/lib/ui_kit_atlas.png",
+       "to": "scripts/lib/ui_kit_atlas.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vicehook",
+   "name": "ViceHook",
+   "version": "0.29.2",
+   "author": "ViceHook",
+   "category": "Runtime",
+   "summary": "ViceMenu sandbox trainer (mouse UI, 12 languages, 200-car garage, bodyguards, animal previews) and native Lua 5.4.7 script host.",
+   "description": "In-title trainer menu with expanded ped/animal/prop/interior/weather/animation catalogs, animal spawn previews, 200-car garage, bodyguard squad, themes & mouse support, 12 languages, and a sandboxed Lua 5.4.7 (vh.api 2) runtime with vehicle handling/pedal/siren, wardrobe/award/item-price tables, weapon wheel events, and game fields.",
+   "library": "libvicehook.so",
+   "path": "vicehook",
+   "workspace": false,
+   "cxx": true,
+   "requires": [],
+   "hotkeys": "F4 or RB + D-Pad Right",
+   "notes": "",
+   "upstream": "https://github.com/0x000NULL/vicehook"
+  },
+  {
+   "id": "pandamart",
+   "name": "PandaMart",
+   "version": "7",
+   "author": "Leering",
+   "category": "Phone Apps",
+   "summary": "In-title phone shopping & Pandakea apps for vehicles, homes, furniture editor, yachts, services, PandaMed Platinum, and Panda Key.",
+   "description": "Adds the PandaMart and Pandakea phone apps with catalog photos and 13 languages. Buy and deliver vehicles, properties, garages, yachts, cruise ships, businesses, pets, guards, in-home furniture layouts, roadside Arms & Atelier dealer, PandaMed Platinum armored medical rescue, and the Panda Key island expansion. Automatically shares the phone grid when VISE is installed.",
+   "library": "libpandamart.so",
+   "path": "pandamart",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "In-title phone app (or Y in vehicle app)",
+   "notes": "Works standalone or alongside VISE.",
+   "upstream": "https://github.com/Leering/PandaMart"
+  },
+  {
+   "id": "palmshift",
+   "name": "Palmshift",
+   "version": "2.0.0-beta.1",
+   "author": "Palmshift contributors",
+   "category": "Phone Apps",
+   "summary": "Phone dealership app to browse, filter, buy, register, resell, and deliver 155 cars and 9 motorcycles.",
+   "description": "Adds the Palmshift dealership tile to the in-title phone with category filters, preview sprites, 5 languages, 155 cars and 9 motorcycles, live delivery, native original-garage registration (deliverable via Scooter Bros), and parked vehicle resale.",
+   "library": "libpalmshift.so",
+   "path": "palmshift",
+   "workspace": false,
+   "cxx": true,
+   "requires": [
+    "vise"
+   ],
+   "hotkeys": "In-title phone app; F10 logs garage diagnostics",
+   "notes": "",
+   "upstream": "https://github.com/Piixell/Palmshift"
+  },
+  {
+   "id": "the-contractor",
+   "name": "The Contractor",
+   "version": "2.0.0-beta.9.1",
+   "author": "ZazaTsar",
+   "category": "Phone Apps",
+   "summary": "Hitman contract phone app with 4-chapter Story Mode, prone crawling/shooting, party barge & mansion contracts, stealth takedowns, disguises, and Buckme payouts.",
+   "description": "Accept assassination contracts from the in-title phone, including the 4-chapter Story Mode ladder, Cartel Message mansion contract, and The Showman party barge. Features prone crawling and shooting, guard detection meter, stealth takedowns, whistle/coin lures, body hiding, NPC disguises, and Buckme economy payouts.",
+   "library": "libthe_contractor.so",
+   "path": "the-contractor",
+   "workspace": false,
+   "cxx": true,
+   "requires": [
+    "vise"
+   ],
+   "hotkeys": "In-title phone app; hold B or LS+RS for disguise; F3 / R3+Down for prone",
+   "notes": "",
+   "upstream": "https://github.com/ZazaTsar/the-contractor",
+   "assets": [
+    {
+     "repo": "ZazaTsar/the-contractor",
+     "tag": "v2.0-beta.9.1",
+     "asset": "The-Contractor-by-ZazaTsar-v2.0-beta.9.1.zip",
+     "sha256": "509a2228dcb6d661bc542be662a594b5cd29f10325572f9f4d9d493ba96b41ad",
+     "size": 4112582,
+     "extract": [
+      {
+       "from": "The Contractor by ZazaTsar/2 - The Contractor/scripts/lib/contractor_icon.png",
+       "to": "scripts/lib/contractor_icon.png"
+      },
+      {
+       "from": "The Contractor by ZazaTsar/2 - The Contractor/scripts/lib/contractor_party.wav",
+       "to": "scripts/lib/contractor_party.wav"
+      },
+      {
+       "from": "The Contractor by ZazaTsar/2 - The Contractor/scripts/lib/disguise",
+       "to": "scripts/lib/disguise"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vicehustling",
+   "name": "VICEHUSTLING",
+   "version": "1.7.1",
+   "author": "VICEHUSTLING contributors",
+   "category": "Phone Apps",
+   "summary": "Free-roam dealing career with wholesale plugs, fronting, trap houses, street orders, cooking, and gang turf blocks.",
+   "description": "Adds the revamped TRAP phone app and full free-roam economy: buy wholesale or front from plugs, stretch/cook recipes (including Shrooms & Steroids), post up on corners, manage trap houses and cookers, fulfill street orders, and contest gang territories.",
+   "library": "libvicehustling.so",
+   "path": "vicehustling",
+   "workspace": false,
+   "cxx": true,
+   "requires": [
+    "vise"
+   ],
+   "hotkeys": "In-title phone app (TRAP)",
+   "notes": "",
+   "upstream": "https://github.com/Sylvester404/VICEHUSTLING",
+   "assets": [
+    {
+     "repo": "Sylvester404/VICEHUSTLING",
+     "tag": "1.7.1",
+     "asset": "VICEHUSTLING-1.7.1-source.zip",
+     "sha256": "9f2a657fd299ae3a4c6b25df38916ce4c1ca42b98830f4b22a90de2289e0a268",
+     "size": 1089041,
+     "extract": [
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_icon_cook.png",
+       "to": "scripts/drug_icon_cook.png"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_icon_lab.png",
+       "to": "scripts/drug_icon_lab.png"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_icon_leader.png",
+       "to": "scripts/drug_icon_leader.png"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_icon_order.png",
+       "to": "scripts/drug_icon_order.png"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_icon_package.png",
+       "to": "scripts/drug_icon_package.png"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_icon_plug.png",
+       "to": "scripts/drug_icon_plug.png"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_icon_port.png",
+       "to": "scripts/drug_icon_port.png"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_icon_rival.png",
+       "to": "scripts/drug_icon_rival.png"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_icon_rumour.png",
+       "to": "scripts/drug_icon_rumour.png"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_icon_trap.png",
+       "to": "scripts/drug_icon_trap.png"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_plug_contact.png",
+       "to": "scripts/drug_plug_contact.png"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_ring.wav",
+       "to": "scripts/drug_ring.wav"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_tile.png",
+       "to": "scripts/drug_tile.png"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_tile_round.png",
+       "to": "scripts/drug_tile_round.png"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_wallpaper.png",
+       "to": "scripts/drug_wallpaper.png"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_wallpaper_blurred.png",
+       "to": "scripts/drug_wallpaper_blurred.png"
+      },
+      {
+       "from": "VICEHUSTLING-1.7.1-source/scripts/drug_sounds",
+       "to": "scripts/drug_sounds"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vise-trailer",
+   "name": "Trailer Hoes",
+   "version": "0.5.1",
+   "author": "vise-trailer contributors",
+   "category": "Phone Apps",
+   "summary": "Buy, deliver, store stash bags in, and sell personal trailers through a phone app.",
+   "description": "Adds a personal trailer dealership app to the in-title phone. Purchase and spawn trailers, stash items inside, and trade them back.",
+   "library": "libvise_trailer.so",
+   "path": "vise-trailer",
+   "workspace": false,
+   "cxx": true,
+   "requires": [
+    "vise"
+   ],
+   "hotkeys": "In-title phone app",
+   "notes": "",
+   "upstream": "https://github.com/bagelshootingvertigo/vise-trailer",
+   "assets": [
+    {
+     "url": "https://github.com/bagelshootingvertigo/vise-trailer/archive/fbbb96dd9e64bc0e999db32c68c90339cca24597.zip",
+     "sha256": "fc6cec161b497bfda3ebc1911aac97625e8a8c3e19100a3d4f9eb6ce2e7cf2da",
+     "size": 2020266,
+     "extract": [
+      {
+       "from": "vise-trailer-fbbb96dd9e64bc0e999db32c68c90339cca24597/scripts/lib/vise_trailer_bg.png",
+       "to": "scripts/lib/vise_trailer_bg.png"
+      },
+      {
+       "from": "vise-trailer-fbbb96dd9e64bc0e999db32c68c90339cca24597/scripts/lib/vise_trailer_splash.png",
+       "to": "scripts/lib/vise_trailer_splash.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "garage-lens",
+   "name": "Garage Lens",
+   "version": "0.6.0",
+   "author": "Garage Lens contributors",
+   "category": "Phone Apps",
+   "summary": "Shows live Signature vehicle preview cards with manufacturer emblems and model years beside the phone in Scooter Bros.",
+   "description": "Reads the active phone garage selection and renders a live Signature preview card (413 studio portraits, 37 manufacturer emblems, and model years) next to the phone so you can identify stored vehicles before requesting them.",
+   "library": "libgarage_lens.so",
+   "path": "garage-lens",
+   "workspace": false,
+   "cxx": true,
+   "requires": [
+    "vise"
+   ],
+   "hotkeys": "Ctrl+Shift+L toggles; automatic in Scooter Bros app",
+   "notes": "",
+   "upstream": "https://github.com/GreyTheImp/Garage-Lens",
+   "assets": [
+    {
+     "repo": "GreyTheImp/Garage-Lens",
+     "tag": "v0.6.0",
+     "asset": "Garage-Lens-0.6.0-manual.zip",
+     "sha256": "980017ce83d31db93132851546f845a6486917179e63d76b76f3871b9a8ae247",
+     "size": 92668850,
+     "extract": [
+      {
+       "from": "plugins/GarageLens/badges.png",
+       "to": "badges.png"
+      },
+      {
+       "from": "plugins/GarageLens/portraits",
+       "to": "portraits"
+      },
+      {
+       "from": "plugins/GarageLens/standouts",
+       "to": "standouts"
+      },
+      {
+       "from": "plugins/GarageLens/studio.png",
+       "to": "studio.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leonida-patrol",
+   "name": "Leonida Patrol",
+   "version": "1.1.13",
+   "author": "Leonida Patrol contributors",
+   "category": "Gameplay",
+   "summary": "Go on duty at your police station, take voiced dispatch calls, mod weapons, call backup, pull drivers over, and arrest suspects.",
+   "description": "VISE-based police patrol mod with station duty markers, voiced radio dispatch, weapon armory & attachment modding, taser & body armor, uniform piece mixing, backup menu, traffic stops, pursuits, and arrests.",
+   "library": "libleonida_patrol.so",
+   "path": "leonida-patrol",
+   "workspace": false,
+   "cxx": true,
+   "requires": [
+    "vise"
+   ],
+   "hotkeys": "Visit Key Lento Police Department blip",
+   "notes": "",
+   "upstream": "https://git.gtahub.st/FireMedicMason/LeonidaPatrol",
+   "assets": [
+    {
+     "url": "https://git.gtahub.st/api/v1/repos/FireMedicMason/LeonidaPatrol/raw/LeonidaPatrol.zip?ref=96636c499fb765d8ff5921a3cb4e12b4fc5b02b7",
+     "sha256": "15b8a3cd52f2166159c98056f58b270703ab503b43c4325665f715eb88d21486",
+     "size": 17274642,
+     "extract": [
+      {
+       "from": "scripts/leonida_patrol",
+       "to": "scripts/leonida_patrol"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "florinida-fr",
+   "name": "Florinida FR",
+   "version": "0.7.0",
+   "author": "Florinida FR",
+   "category": "Gameplay",
+   "summary": "Standalone police patrol mod with voiced dispatch, callsigns, SQLite MDT, patrol conversations, traffic stops, custody, and radio.",
+   "description": "Full standalone first-responder simulation featuring voiced dispatch audio (1,140 clips & 505 streets), department callsigns, patrol conversations, BOLO ALPR intel, searchable SQLite MDT records, standing arrest resistance, Arrow Gas service, patrol fleet, and custody transport.",
+   "library": "libflorinida_fr.so",
+   "path": "florinida-fr",
+   "workspace": false,
+   "cxx": true,
+   "requires": [],
+   "hotkeys": "Configurable in Florinida FR.ini",
+   "notes": "Requires libsqlite3 development headers when building from source.",
+   "upstream": "https://github.com/ItsMK1/florinida-fr",
+   "assets": [
+    {
+     "repo": "ItsMK1/florinida-fr",
+     "tag": "v0.7.0",
+     "asset": "Florinida-FR-0.7.0.zip",
+     "sha256": "f09cef665125b147775f06dd6d960e347fd1f5c733585d3952a8c3197e72e664",
+     "size": 72190831,
+     "extract": [
+      {
+       "from": "assets/audio",
+       "to": "assets/audio"
+      },
+      {
+       "from": "renderer/handset.png",
+       "to": "renderer/handset.png"
+      },
+      {
+       "from": "renderer/key-lento-seal.png",
+       "to": "renderer/key-lento-seal.png"
+      },
+      {
+       "from": "Florinida FR.dll",
+       "to": "assets/audio/Florinida FR.dispatch",
+       "offset": 1853248,
+       "length": 73095662
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leonida-undead",
+   "name": "Leonida Undead",
+   "version": "1.4.0",
+   "author": "Leonida Undead",
+   "category": "Gameplay",
+   "summary": "Wave-based zombie survival mode with P2P co-op, new lobby UI, mystery box, weapon shop, bonuses, zones, and 3D spatial audio.",
+   "description": "Turns Leonida into a round-based zombie survival arena with up to 4-player peer-to-peer UDP co-op, invite codes & UPnP, redesigned fullscreen menu/HUD, survival zones, weapon mystery box, power-up drops, shop upgrades, and 3D spatial sound effects.",
+   "library": "libleonida_undead.so",
+   "path": "leonida-undead",
+   "workspace": false,
+   "cxx": true,
+   "requires": [],
+   "hotkeys": "F9 opens the survival menu",
+   "notes": "",
+   "upstream": "https://github.com/ssyst3mfr/leonida-undead",
+   "assets": [
+    {
+     "repo": "ssyst3mfr/leonida-undead",
+     "tag": "v1.4.0",
+     "asset": "LeonidaUndead-v1.4.0.zip",
+     "sha256": "9baca1861ef6515c57c32847cca1df6231110777efaa35053d5886b28d1c40b0",
+     "size": 46128900,
+     "extract": [
+      {
+       "from": "LeonidaUndead-v1.4.0/mods/ZombieMode/boite/arme_akulus.png",
+       "to": "assets/boite/arme_akulus.png"
+      },
+      {
+       "from": "LeonidaUndead-v1.4.0/mods/ZombieMode/boite/arme_akulus_lum.png",
+       "to": "assets/boite/arme_akulus_lum.png"
+      },
+      {
+       "from": "LeonidaUndead-v1.4.0/mods/ZombieMode/boite/arme_assaut_kz59.png",
+       "to": "assets/boite/arme_assaut_kz59.png"
+      },
+      {
+       "from": "LeonidaUndead-v1.4.0/mods/ZombieMode/boite/arme_assaut_kz59_lum.png",
+       "to": "assets/boite/arme_assaut_kz59_lum.png"
+      },
+      {
+       "from": "LeonidaUndead-v1.4.0/mods/ZombieMode/boite/arme_pistolet_es9.png",
+       "to": "assets/boite/arme_pistolet_es9.png"
+      },
+      {
+       "from": "LeonidaUndead-v1.4.0/mods/ZombieMode/boite/arme_pistolet_es9_lum.png",
+       "to": "assets/boite/arme_pistolet_es9_lum.png"
+      },
+      {
+       "from": "LeonidaUndead-v1.4.0/mods/ZombieMode/boite/arme_precision_m306.png",
+       "to": "assets/boite/arme_precision_m306.png"
+      },
+      {
+       "from": "LeonidaUndead-v1.4.0/mods/ZombieMode/boite/arme_precision_m306_lum.png",
+       "to": "assets/boite/arme_precision_m306_lum.png"
+      },
+      {
+       "from": "LeonidaUndead-v1.4.0/mods/ZombieMode/sons",
+       "to": "assets/sons"
+      },
+      {
+       "from": "LeonidaUndead-v1.4.0/mods/ZombieMode/ui",
+       "to": "assets/ui"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "overkill-vi",
+   "name": "Overkill VI",
+   "version": "1.3.0",
+   "author": "WinterMeat",
+   "category": "Gameplay",
+   "summary": "Heavy hits tear off the limb they land on, with dynamic kill cams on standout kills.",
+   "description": "Adds weapon-tuned limb dismemberment and dramatic kill cams to combat, configurable through overkill.ini.",
+   "library": "liboverkill_vi.so",
+   "path": "overkill-vi",
+   "workspace": false,
+   "cxx": true,
+   "requires": [],
+   "hotkeys": "Configured via overkill.ini",
+   "notes": "",
+   "upstream": "https://github.com/WinterMeat/OverkillVI"
+  },
+  {
+   "id": "karma-control",
+   "name": "Karma Control",
+   "version": "1.1.0",
+   "author": "Karma Control",
+   "category": "Gameplay",
+   "summary": "F7 menu to view, edit, lock, or scale karma and Jason & Lucia's relationship meter, and inspect live events.",
+   "description": "Heartline (Karma Control) lets you inspect and modify karma and Jason & Lucia's relationship score, lock values, switch karma modes (Normal, Halted, Psycho, Inverted), tune positive/negative multipliers, and view recent events in a two-tab overlay panel.",
+   "library": "libkarma_control.so",
+   "path": "karma-control",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "F7 or RB + D-Pad Down (Tab / Q / E / LB / RB switches tabs)",
+   "notes": "",
+   "upstream": "https://github.com/dexit141/karma-control"
+  },
+  {
+   "id": "open-vault",
+   "name": "Open Vault",
+   "version": "0.2.0",
+   "author": "OpenVault (PengVIn port)",
+   "category": "Gameplay",
+   "summary": "Unlocks and swings open nearby bank vault doors while suppressing robbery site alarms.",
+   "description": "Automatically detects nearby bank vault doors within the configured radius, unlocks and swings them open, and silences the robbery site alarm.",
+   "library": "libopen_vault.so",
+   "path": "open-vault",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "Automatic near bank vaults (vault-open.ini)",
+   "notes": "",
+   "upstream": "https://github.com/S3RAPH-1M/OpenVault"
+  },
+  {
+   "id": "vicenet",
+   "name": "ViceNet",
+   "version": "2.2.3",
+   "author": "ViceNet Contributors",
+   "category": "Gameplay",
+   "summary": "AI NPC companion mod with voice, FaceEngine lip sync, phone display, moods, real weapon hand-overs, staff/employees, outfits, People's lives API, and actions.",
+   "description": "Connects the title over local TCP (127.0.0.1:18095) to the ViceNet companion service so nearby NPCs react with dynamic AI dialogue, voice & FaceEngine lip sync, game-driven moods & facial expressions, real gun hand-overs with parts/colours and companion back-slung long guns, phone display rendering, employees & businesses, real outfit switching, People's lives API (schedules, homes, workplaces, tourists, bonds & households), VISE pause settings, and world-aware actions.",
+   "library": "libvicenet.so",
+   "path": "vicenet",
+   "workspace": false,
+   "cxx": true,
+   "requires": [
+    "vise"
+   ],
+   "hotkeys": "Double-tap D-Pad Left (PTT) / phone app",
+   "notes": "",
+   "upstream": "https://github.com/trevaun23/ViceNET"
+  },
+  {
+   "id": "manual-6",
+   "name": "Manual 6",
+   "version": "1.0.0",
+   "author": "jackonick (PengVIn port)",
+   "category": "Vehicles",
+   "summary": "Six-speed manual gearbox with clutch simulation, over-rev protection, and gear HUD.",
+   "description": "Adds realistic 6-speed manual transmission shifting with clutch engagement, RPM over-rev protection, and a compact gear indicator overlay.",
+   "library": "libmanual_6.so",
+   "path": "manual-6",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "Configurable shift/clutch bindings",
+   "notes": "",
+   "upstream": "https://github.com/Villain-GH/victory-mods"
+  },
+  {
+   "id": "speedometer",
+   "name": "Speedometer",
+   "version": "1.0.0",
+   "author": "jackonick (PengVIn port)",
+   "category": "Vehicles",
+   "summary": "Transparent round speedometer dial and digital readout with NOS and fuel gauges.",
+   "description": "Draws a clean transparent analog/digital speedometer with RPM shift colors, NOS bar, and fuel gauge while driving.",
+   "library": "libspeedometer.so",
+   "path": "speedometer",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "Automatic when driving",
+   "notes": "",
+   "upstream": "https://github.com/Villain-GH/victory-mods"
+  },
+  {
+   "id": "vicedrive",
+   "name": "ViceDrive",
+   "version": "1.2.2",
+   "author": "PEVsufferer",
+   "category": "Vehicles",
+   "summary": "Digital dashboard, 0-100 launch timer, G-meter, and in-game car radio overlay.",
+   "description": "Dear ImGui driving telemetry dashboard featuring digital speed/gear/RPM readout, 0-100 km/h launch timer with best-time tracking, live G-force meter, and an in-car radio overlay.",
+   "library": "libvicedrive.so",
+   "path": "vicedrive",
+   "workspace": false,
+   "cxx": true,
+   "requires": [
+    "vise"
+   ],
+   "hotkeys": "F8 (Radio) / Shift+F8 (Dash)",
+   "notes": "",
+   "upstream": "https://github.com/PEVsufferer/ViceDrive"
+  },
+  {
+   "id": "vi-stance",
+   "name": "VI-Stance",
+   "version": "0.8.7",
+   "author": "TeamX",
+   "category": "Vehicles",
+   "summary": "Per-vehicle ride height, track width, camber, wheel sizing, Airfit/Static suspension, motorbikes, and Drift mode with axle grip.",
+   "description": "Customize cars and motorbikes with per-vehicle ride height, track width, camber, wheel sizing, Airfit and Static suspension presets, parked-car wake, Drift mode steering lock, and independent front/rear axle grip via F6 or the phone app.",
+   "library": "libvi_stance.so",
+   "path": "vi-stance",
+   "workspace": false,
+   "cxx": true,
+   "requires": [
+    "vise"
+   ],
+   "hotkeys": "In-title phone app",
+   "notes": "",
+   "upstream": "https://github.com/embrayage/VI-Stance",
+   "assets": [
+    {
+     "url": "https://github.com/embrayage/VI-Stance/archive/50b951ea5c541d6d13ee7601ac35303c2abdd11f.zip",
+     "sha256": "1220522fdd87892ebb96a5c09654b76f3dc452781348c87dcf46d4273ef72811",
+     "size": 764794,
+     "extract": [
+      {
+       "from": "VI-Stance-50b951ea5c541d6d13ee7601ac35303c2abdd11f/phone-app/scripts/lib/vise_stance_scan.png",
+       "to": "scripts/lib/vise_stance_scan.png"
+      },
+      {
+       "from": "VI-Stance-50b951ea5c541d6d13ee7601ac35303c2abdd11f/ui/lib/vi_stance_font.png",
+       "to": "scripts/lib/vi_stance_font.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flying-cars",
+   "name": "Flying Cars",
+   "version": "1.0.0",
+   "author": "Mirco90",
+   "category": "Vehicles",
+   "summary": "Flying cars physics cheat with flight audio and road-speed wheel sound fix.",
+   "description": "Lets any land vehicle take off and fly with custom aerodynamic handling, flight audio, and wheel-speed audio correction.",
+   "library": "libflying_cars.so",
+   "path": "flying-cars",
+   "workspace": false,
+   "cxx": true,
+   "requires": [
+    "vise"
+   ],
+   "hotkeys": "In-title phone contact / toggle",
+   "notes": "",
+   "upstream": "https://github.com/iMex6K/FlyingCarsGTAVI"
+  },
+  {
+   "id": "lightbar",
+   "name": "Lightbar",
+   "version": "1.4.0",
+   "author": "lightbar (PengVIn port)",
+   "category": "Vehicles",
+   "summary": "Emergency vehicle lightbar stages, park mode, airhorn, auto siren, and crash-proof lightbar.",
+   "description": "Adds staged emergency lightbar controls, park mode (keeps lights on when stopped/exited), held-horn airhorn, speed-based auto siren, and crash-proof lightbar persistence.",
+   "library": "liblightbar.so",
+   "path": "lightbar",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "L / Horn cycles stages; hold Horn for airhorn; O switches lights off (also on foot when parked)",
+   "notes": "",
+   "upstream": "https://github.com/keiranross/lightbar"
+  },
+  {
+   "id": "gps-hud",
+   "name": "GPS HUD",
+   "version": "1.6.0",
+   "author": "GpsArrows",
+   "category": "Vehicles",
+   "summary": "Places 3D race chevron arrows and lane-angled turn signs along the minimap GPS route.",
+   "description": "Reads the title's active minimap GPS path and renders smooth 8-step fading 3D race chevrons and lane-angled turn/keep signs directly along the road ahead, configurable live in PengVIn > Mods or GpsArrows.ini.",
+   "library": "libgps_hud.so",
+   "path": "gps-hud",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "F7 toggles (configurable in PengVIn > Mods or GpsArrows.ini)",
+   "notes": "",
+   "upstream": "https://github.com/garuspl/gta6-gps-hud"
+  },
+  {
+   "id": "topper-trainer",
+   "name": "Topper Trainer",
+   "version": "0.1.0",
+   "author": "oakboat (original trainer); PengVIn port by d1ll",
+   "category": "Gameplay",
+   "summary": "In-game trainer with player, vehicle, weapon, world and teleport options, a spawn catalog and saved favorites. Opens with F9 or L3 + R3.",
+   "description": "Topper Trainer is a PengVIn port of the gta6master trainer: invincibility, noclip, vehicle and weapon catalogs, time and weather, teleports with saved locations, favorites and searchable pages, drawn on PengVIn's overlay. English by default, Spanish built in.",
+   "library": "libtopper_trainer.so",
+   "path": "topper-trainer",
+   "workspace": false,
+   "cxx": true,
+   "requires": [],
+   "hotkeys": "F9 or L3 + R3",
+   "notes": "Leonida Undead also uses F9: with both installed, change the key in Settings > Controls.",
+   "upstream": "https://git.gtahub.st/d1ll/Topper-Trainer",
+   "assets": [
+    {
+     "url": "https://git.gtahub.st/d1ll/Topper-Trainer/archive/77f1b1d0e1df21363b76cfda00b2b73f29f9b7f6.zip",
+     "sha256": "a750349d217cbcad521beb414298a1d7c815b5cc555559ad8fa54097346ed683",
+     "size": 1109794,
+     "extract": [
+      {
+       "from": "topper-trainer/images",
+       "to": "images"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kerosene",
+   "name": "Kerosene",
+   "version": "0.14.2-alpha",
+   "author": "ACDevkit; PengVIn port updated to 0.14 by npixelz",
+   "category": "Gameplay",
+   "summary": "Trainer and sandbox menu with player, weapon, vehicle, teleport, spawner, weather and visual options, a prop editor and 11 languages. Opens with F4 or RB + D-Pad Up.",
+   "description": "Kerosene 0.14.2-alpha as a native mod: god mode, noclip, outfits, weapons and loadouts, vehicle parts and performance, over 1,400 teleports, a vehicle, ped and object spawner, time and weather, markers and radar, Spooner Mode and sandbox toys. Keeps the settings of the Kerosene built into PengVIn.",
+   "library": "libkerosene.so",
+   "path": "kerosene",
+   "workspace": false,
+   "cxx": true,
+   "requires": [],
+   "hotkeys": "F4 or RB + D-Pad Up",
+   "notes": "Only for title 1.0.2.1. ViceHook also opens with F4: with both on, change one key. Some 0.13 and 0.14 features do not work on Linux yet (see the README).",
+   "upstream": "https://github.com/ACDevkit/Kerosene",
+   "assets": [
+    {
+     "url": "https://github.com/ACDevkit/Kerosene/archive/94fc572d2d21e67256936250e2129b6b9579b01d.zip",
+     "sha256": "6ea127b5ef9b13d2c3b048edbb0255264dbf6bf3fe3a27cfa0a31d016766a53e",
+     "size": 19077599,
+     "extract": [
+      {
+       "from": "Kerosene-94fc572d2d21e67256936250e2129b6b9579b01d/data/banner.png",
+       "to": "data/banner.png"
+      },
+      {
+       "from": "Kerosene-94fc572d2d21e67256936250e2129b6b9579b01d/data/pricedown",
+       "to": "data/pricedown"
+      },
+      {
+       "from": "Kerosene-94fc572d2d21e67256936250e2129b6b9579b01d/data/xmas",
+       "to": "data/xmas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "variable-weather",
+   "name": "VarIable Weather Everywhere",
+   "version": "0.2.2",
+   "author": "Adstar123",
+   "category": "World",
+   "summary": "More varied dynamic weather in spells timed in minutes of play, with rain that falls.",
+   "description": "Expands the title's weather rotation across 168 weather types including storms, rain, fog, overcast, tropical storms, and hurricanes timed in minutes of play. The weather carries on after loads and restarts.",
+   "library": "libVarIableWeather.so",
+   "path": "variable-weather",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "Automatic (configured via VarIableWeather.ini)",
+   "notes": "",
+   "upstream": "https://github.com/Adstar123/VarIable-Weather-Everywhere"
+  },
+  {
+   "id": "extended-shops",
+   "name": "ExtendedShops",
+   "version": "1.2.1",
+   "author": "iMex6K",
+   "category": "World",
+   "summary": "Unlocks cross-character and NPC hair, makeup, tattoos, piercings, and 80 custom-colour grillz in shops.",
+   "description": "Expands in-title barbers, tattoo parlors, and shops with NPC and cross-character cosmetics, 80 custom-colour grillz, Random Look brow & per-category makeup controls, body fitting, Wardrobe Studio compatibility, and look management.",
+   "library": "libextended_shops.so",
+   "path": "extended-shops",
+   "workspace": false,
+   "cxx": true,
+   "requires": [
+    "vise"
+   ],
+   "hotkeys": "Visit in-title shops",
+   "notes": "Unofficial PengVIn Linux port of iMex6K's ExtendedShops (free, PolyForm Strict licence with author permission). Report Linux/PengVIn bugs to pengvin-community-mods, not upstream.",
+   "upstream": "https://github.com/iMex6K/ExtendedShops"
+  },
+  {
+   "id": "protagonist-swap",
+   "name": "Protagonist Swap",
+   "version": "3.0.0",
+   "author": "Sweet-Victory",
+   "category": "World",
+   "summary": "Play the title as any of 312 story characters with a picture-grid F5 menu, instant wardrobe, per-character outfits, and optional Vicki voice.",
+   "description": "Swaps Lucia or Jason with any of 312 story cast members across free roam, missions, and cutscenes. Includes a searchable 4-column picture-grid F5 menu with title portraits, instant wardrobe/shops/body armor after swapping without reloading, per-character outfits that survive a save and load, optional Vicki voice read straight from upstream's unmodified release file, and automatic Villain Wear coordination.",
+   "library": "libprotagonist_swap.so",
+   "path": "protagonist-swap",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "F5 or RB + D-Pad Right",
+   "notes": "Optional Vicki voice: download the official protagonist-swap.dll (about 800 MB) from upstream's v3.0 release and place it unmodified in ~/.local/share/PengVIn/mods/.pengvin/data/protagonist-swap/. Upstream's terms: personal use only; do not extract or redistribute the voice. Updating from 2.5.1-alpha: set wardrobe_profiles = on in protagonist-swap.ini to have each character's outfits given back.",
+   "upstream": "https://github.com/Sweet-Victory/protagonist-swap-mod"
+  },
+  {
+   "id": "villain-fps",
+   "name": "Villain-FPV",
+   "version": "1.4.0",
+   "author": "Villain (Villain-GH)",
+   "category": "Gameplay",
+   "summary": "First-person camera, live F6 settings overlay, adjustable vehicle mirrors & sunvisors, 4-layout speedometer, Manual 6 gearbox, fp-drivecam, and per-camera FOV.",
+   "description": "All-in-one first-person camera and driving mod adding a fourth First Person view step, F6 in-game settings & color selector overlay, adjustable left/right/rearview mirrors with live Aim Mode, flip-down driver & passenger sunvisors, anti-aliased speedometer with 4 live-reloadable layouts (dial, forza, nfs, man6), Manual 6 gearbox with clutch, fp-drivecam head dynamics, and independent 4-camera gameplay FOV.",
+   "library": "villain_fpv.so",
+   "requires": [],
+   "hotkeys": "V / View cycles first person; F6 / Hold D-Pad Down + RB settings & mirrors; B + X Manual 6; B / X shifts; LB clutch",
+   "notes": "Third-party prebuilt release. Live-configured via F6 or villain_fpv.ini, mirrors.ini, and fp-drivecam.ini (automatically migrates existing villain_fps.ini).",
+   "upstream": "https://github.com/Villain-GH/Villain-FPV",
+   "prebuilt": {
+    "repo": "Villain-GH/Villain-FPV",
+    "tag": "v1.4.0",
+    "asset": "Villain-FPV-v1.4.0-PengVIn-linux-x64.tar.gz",
+    "sha256": "b2efbd3fbfe472706e16cf9b54842e9b300d6a118e328f4bb77626a641a71fc3",
+    "size": 447723
+   }
+  },
+  {
+   "id": "nsfwear",
+   "name": "NSFWear",
+   "version": "0.2.0",
+   "author": "Villain (Villain-GH)",
+   "category": "World",
+   "summary": "Optional standalone drop-in NSFW add-on for Villain Wear.",
+   "description": "Automatically detected by Villain Wear to unlock the NSFW tab, bare body layers, Areola & Vulva Lips customizers, and adult animations. Removing or disabling it returns Villain Wear to SFW.",
+   "library": "libnsfwear.so",
+   "requires": [],
+   "hotkeys": "Opens inside Villain Wear Studio (F5 or RB + D-Pad Left)",
+   "notes": "Third-party prebuilt release. Requires the built-in Villain Wear mod to be enabled in Installed.",
+   "upstream": "https://github.com/Villain-GH/NSFWear",
+   "prebuilt": {
+    "repo": "Villain-GH/NSFWear",
+    "tag": "v0.2.0",
+    "asset": "NSFWear.zip",
+    "sha256": "aa601594ea85954facefac244bd42ccc38fbc5a1a30a3b55332f944db3f692b8",
+    "size": 166799
+   }
+  },
+  {
+   "id": "bank-heist",
+   "name": "Bank Heist Mod",
+   "version": "1.0.3",
+   "author": "SIEMIPIER",
+   "category": "Gameplay",
+   "summary": "Rob the 8 bank vaults of Leonida as Lucia with Yasmani's vault kit, alarm guard, cloud CCTV, and drill minigame.",
+   "description": "Adds playable bank vault heists across all 8 Leonida vaults: get the vault kit from Yasmani, cut the bank's silent alarm (backed by bhm-alarm-guard), wipe cloud CCTV, drill the vault door in a two-gauge minigame with spatial drill audio, and escape clean.",
+   "library": "libbank_heist.so",
+   "path": "bank-heist",
+   "workspace": false,
+   "cxx": true,
+   "requires": [
+    "vise"
+   ],
+   "hotkeys": "F/Y drill, Q+E/LT+RT gauges, X/B stop; configurable in PengVIn > Mods",
+   "notes": "Play as Lucia for vault drilling.",
+   "upstream": "https://github.com/SIEMIPIER/Bank-Heist-Mod",
+   "assets": [
+    {
+     "repo": "SIEMIPIER/Bank-Heist-Mod",
+     "tag": "v1.0.3",
+     "asset": "BankHeistMod-1.0.3.zip",
+     "sha256": "bf06363bb8d297efdcde6f4de05c10f25025bde9a6669c0449b40dcdc0cf3f18",
+     "size": 798177,
+     "extract": [
+      {
+       "from": "BankHeistMod-1.0.3/bin/scripts/bhm_images",
+       "to": "scripts/bhm_images"
+      },
+      {
+       "from": "BankHeistMod-1.0.3/bin/scripts/bhm_sounds",
+       "to": "scripts/bhm_sounds"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gunecho",
+   "name": "GunEcho",
+   "version": "1.2.0",
+   "author": "GunEcho (PengVIn port)",
+   "category": "Audio",
+   "summary": "Procedural gunshot echoes, indoor/outdoor reverb tails, bullet whizzes, and ricochets using live wall raycasts.",
+   "description": "Adds synthesized gunshot boost, low-end body thump, live 8-direction wall reflection and flutter echoes, environment-matched stereo reverb tails, NPC gunfire echoes, supersonic bullet whizz/cracks, and bullet impact ricochets with live config support.",
+   "library": "libgunecho.so",
+   "path": "gunecho",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "",
+   "notes": "Configurable in PengVIn > Mods or GunEcho.ini.",
+   "upstream": ""
+  },
+  {
+   "id": "vi-emotes",
+   "name": "VI Emotes",
+   "version": "2.0.1",
+   "author": "skicarver522",
+   "category": "Gameplay",
+   "summary": "157 Fortnite-style emotes across 20 wheel pages with group emotes, Conga Line, foot/hand IK, modern radial wheel, and Party Mode NPC sync.",
+   "description": "Adds an interactive 8-slot emote wheel (Modern Fortnite or Classic RDR2) with 157 retargeted custom body animations, group emotes with hand/foot IK, Conga Line traversal queues, gapless pause-synced intro+loop music, weapon visibility toggles, and Party Mode syncing nearby NPCs.",
+   "library": "libvi_emotes.so",
+   "path": "vi-emotes",
+   "workspace": false,
+   "cxx": true,
+   "requires": [
+    "vise"
+   ],
+   "hotkeys": "Hold B or D-Pad Left + R3 (wheel); C / R3+Up (Conga); Y / Triangle in wheel (NPC sync); R / Square (reset)",
+   "notes": "Requires VISE. Keybinds configurable in PengVIn > Mods.",
+   "upstream": "https://github.com/skicarver522/VI-Emotes",
+   "assets": [
+    {
+     "repo": "skicarver522/VI-Emotes",
+     "tag": "v2.0.1",
+     "asset": "VI-Emotes-v2.0.1.zip",
+     "sha256": "7812e1754d6a95b3b2e4d2173a0cd0e122dea43dd109e8db102c2d680005c652",
+     "size": 594091764,
+     "extract": [
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_bg.png",
+       "to": "scripts/vi_emotes/rdr/wheel_bg.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_bg_rdr.png",
+       "to": "scripts/vi_emotes/rdr/wheel_bg_rdr.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel0.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel0.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel0_rdr.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel0_rdr.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel1.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel1.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel1_rdr.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel1_rdr.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel2.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel2.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel2_rdr.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel2_rdr.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel3.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel3.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel3_rdr.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel3_rdr.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel4.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel4.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel4_rdr.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel4_rdr.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel5.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel5.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel5_rdr.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel5_rdr.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel6.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel6.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel6_rdr.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel6_rdr.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel7.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel7.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/wheel_sel7_rdr.png",
+       "to": "scripts/vi_emotes/rdr/wheel_sel7_rdr.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/6foot7foot/icon.png",
+       "to": "scripts/vi_emotes/rdr/6foot7foot/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/aroundtheworld/icon.png",
+       "to": "scripts/vi_emotes/rdr/aroundtheworld/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/bazooka/icon.png",
+       "to": "scripts/vi_emotes/rdr/bazooka/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/bearhug/icon.png",
+       "to": "scripts/vi_emotes/rdr/bearhug/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/beatzbunny/icon.png",
+       "to": "scripts/vi_emotes/rdr/beatzbunny/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/bestmates/icon.png",
+       "to": "scripts/vi_emotes/rdr/bestmates/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/bigguy/icon.png",
+       "to": "scripts/vi_emotes/rdr/bigguy/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/billybounce/icon.png",
+       "to": "scripts/vi_emotes/rdr/billybounce/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/bimbamboom/icon.png",
+       "to": "scripts/vi_emotes/rdr/bimbamboom/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/birdbrain/icon.png",
+       "to": "scripts/vi_emotes/rdr/birdbrain/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/boneless/icon.png",
+       "to": "scripts/vi_emotes/rdr/boneless/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/boogiebomb/icon.png",
+       "to": "scripts/vi_emotes/rdr/boogiebomb/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/boop/icon.png",
+       "to": "scripts/vi_emotes/rdr/boop/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/breakdown/icon.png",
+       "to": "scripts/vi_emotes/rdr/breakdown/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/breakneck/icon.png",
+       "to": "scripts/vi_emotes/rdr/breakneck/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/businessupfront/icon.png",
+       "to": "scripts/vi_emotes/rdr/businessupfront/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/byebyebye/icon.png",
+       "to": "scripts/vi_emotes/rdr/byebyebye/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/chaostheory/icon.png",
+       "to": "scripts/vi_emotes/rdr/chaostheory/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/cheerup/icon.png",
+       "to": "scripts/vi_emotes/rdr/cheerup/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/cicada/icon.png",
+       "to": "scripts/vi_emotes/rdr/cicada/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/clickclickflash/icon.png",
+       "to": "scripts/vi_emotes/rdr/clickclickflash/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/crabby/icon.png",
+       "to": "scripts/vi_emotes/rdr/crabby/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/crackdown/icon.png",
+       "to": "scripts/vi_emotes/rdr/crackdown/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/crashsvictory/icon.png",
+       "to": "scripts/vi_emotes/rdr/crashsvictory/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/cryforme/icon.png",
+       "to": "scripts/vi_emotes/rdr/cryforme/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/dancemonkey/icon.png",
+       "to": "scripts/vi_emotes/rdr/dancemonkey/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/defaultdance/icon.png",
+       "to": "scripts/vi_emotes/rdr/defaultdance/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/dignified/icon.png",
+       "to": "scripts/vi_emotes/rdr/dignified/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/discofever/icon.png",
+       "to": "scripts/vi_emotes/rdr/discofever/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/discosurfcurse/icon.png",
+       "to": "scripts/vi_emotes/rdr/discosurfcurse/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/distractiondance/icon.png",
+       "to": "scripts/vi_emotes/rdr/distractiondance/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/dootdoot/icon.png",
+       "to": "scripts/vi_emotes/rdr/dootdoot/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/dothesplit/icon.png",
+       "to": "scripts/vi_emotes/rdr/dothesplit/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/dracula/icon.png",
+       "to": "scripts/vi_emotes/rdr/dracula/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/electroshuffle/icon.png",
+       "to": "scripts/vi_emotes/rdr/electroshuffle/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/electroswing/icon.png",
+       "to": "scripts/vi_emotes/rdr/electroswing/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/esdeekid/icon.png",
+       "to": "scripts/vi_emotes/rdr/esdeekid/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/everybodylovesme/icon.png",
+       "to": "scripts/vi_emotes/rdr/everybodylovesme/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/fazbearband/icon.png",
+       "to": "scripts/vi_emotes/rdr/fazbearband/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/feelit/icon.png",
+       "to": "scripts/vi_emotes/rdr/feelit/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/fiestaflame/icon.png",
+       "to": "scripts/vi_emotes/rdr/fiestaflame/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/fireball/icon.png",
+       "to": "scripts/vi_emotes/rdr/fireball/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/firework/icon.png",
+       "to": "scripts/vi_emotes/rdr/firework/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/fistbump/icon.png",
+       "to": "scripts/vi_emotes/rdr/fistbump/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/flamenco/icon.png",
+       "to": "scripts/vi_emotes/rdr/flamenco/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/flashbackbreakdown/icon.png",
+       "to": "scripts/vi_emotes/rdr/flashbackbreakdown/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/floss/icon.png",
+       "to": "scripts/vi_emotes/rdr/floss/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/freeflow/icon.png",
+       "to": "scripts/vi_emotes/rdr/freeflow/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/freemix/icon.png",
+       "to": "scripts/vi_emotes/rdr/freemix/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/freestylin/icon.png",
+       "to": "scripts/vi_emotes/rdr/freestylin/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/fresh/icon.png",
+       "to": "scripts/vi_emotes/rdr/fresh/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/frightfunk/icon.png",
+       "to": "scripts/vi_emotes/rdr/frightfunk/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/fusionhah/icon.png",
+       "to": "scripts/vi_emotes/rdr/fusionhah/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/gangnamstyle/icon.png",
+       "to": "scripts/vi_emotes/rdr/gangnamstyle/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/getfunky/icon.png",
+       "to": "scripts/vi_emotes/rdr/getfunky/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/getgriddy/icon.png",
+       "to": "scripts/vi_emotes/rdr/getgriddy/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/getoutofyourmind/icon.png",
+       "to": "scripts/vi_emotes/rdr/getoutofyourmind/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/gocatgo/icon.png",
+       "to": "scripts/vi_emotes/rdr/gocatgo/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/gogopowerrangers/icon.png",
+       "to": "scripts/vi_emotes/rdr/gogopowerrangers/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/groovejam/icon.png",
+       "to": "scripts/vi_emotes/rdr/groovejam/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/hangloosecelebration/icon.png",
+       "to": "scripts/vi_emotes/rdr/hangloosecelebration/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/highfive/icon.png",
+       "to": "scripts/vi_emotes/rdr/highfive/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/hipsdontlie/icon.png",
+       "to": "scripts/vi_emotes/rdr/hipsdontlie/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/hoopmaster/icon.png",
+       "to": "scripts/vi_emotes/rdr/hoopmaster/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/hotlinebling/icon.png",
+       "to": "scripts/vi_emotes/rdr/hotlinebling/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/hurtknee/icon.png",
+       "to": "scripts/vi_emotes/rdr/hurtknee/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/iamevilhomer/icon.png",
+       "to": "scripts/vi_emotes/rdr/iamevilhomer/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/iliketomoveit/icon.png",
+       "to": "scripts/vi_emotes/rdr/iliketomoveit/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/illegal/icon.png",
+       "to": "scripts/vi_emotes/rdr/illegal/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/imdiamond/icon.png",
+       "to": "scripts/vi_emotes/rdr/imdiamond/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/infinitedab/icon.png",
+       "to": "scripts/vi_emotes/rdr/infinitedab/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/interstellarbass/icon.png",
+       "to": "scripts/vi_emotes/rdr/interstellarbass/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/ishowflip/icon.png",
+       "to": "scripts/vi_emotes/rdr/ishowflip/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/itsdynamite/icon.png",
+       "to": "scripts/vi_emotes/rdr/itsdynamite/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/itsgotime/icon.png",
+       "to": "scripts/vi_emotes/rdr/itsgotime/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/itsme/icon.png",
+       "to": "scripts/vi_emotes/rdr/itsme/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/jabbaswitchway/icon.png",
+       "to": "scripts/vi_emotes/rdr/jabbaswitchway/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/jellyfishjam/icon.png",
+       "to": "scripts/vi_emotes/rdr/jellyfishjam/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/jellyfrog/icon.png",
+       "to": "scripts/vi_emotes/rdr/jellyfrog/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/jump/icon.png",
+       "to": "scripts/vi_emotes/rdr/jump/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/jumparound/icon.png",
+       "to": "scripts/vi_emotes/rdr/jumparound/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/laidbackshuffle/icon.png",
+       "to": "scripts/vi_emotes/rdr/laidbackshuffle/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/lastforever/icon.png",
+       "to": "scripts/vi_emotes/rdr/lastforever/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/laughitup/icon.png",
+       "to": "scripts/vi_emotes/rdr/laughitup/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/laughofpower/icon.png",
+       "to": "scripts/vi_emotes/rdr/laughofpower/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/lildiplodoculus/icon.png",
+       "to": "scripts/vi_emotes/rdr/lildiplodoculus/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/livinglarge/icon.png",
+       "to": "scripts/vi_emotes/rdr/livinglarge/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/lunarparty/icon.png",
+       "to": "scripts/vi_emotes/rdr/lunarparty/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/luxefit/icon.png",
+       "to": "scripts/vi_emotes/rdr/luxefit/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/marshwalk/icon.png",
+       "to": "scripts/vi_emotes/rdr/marshwalk/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/merehuso/icon.png",
+       "to": "scripts/vi_emotes/rdr/merehuso/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/midnightsun/icon.png",
+       "to": "scripts/vi_emotes/rdr/midnightsun/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/mikumiku/icon.png",
+       "to": "scripts/vi_emotes/rdr/mikumiku/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/mikumikubeam/icon.png",
+       "to": "scripts/vi_emotes/rdr/mikumikubeam/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/moongazer/icon.png",
+       "to": "scripts/vi_emotes/rdr/moongazer/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/musicboxmannequin/icon.png",
+       "to": "scripts/vi_emotes/rdr/musicboxmannequin/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/nevercantell/icon.png",
+       "to": "scripts/vi_emotes/rdr/nevercantell/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/nevergonna/icon.png",
+       "to": "scripts/vi_emotes/rdr/nevergonna/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/ninjastyle/icon.png",
+       "to": "scripts/vi_emotes/rdr/ninjastyle/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/nitrofueled/icon.png",
+       "to": "scripts/vi_emotes/rdr/nitrofueled/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/nosweat/icon.png",
+       "to": "scripts/vi_emotes/rdr/nosweat/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/officechariot/icon.png",
+       "to": "scripts/vi_emotes/rdr/officechariot/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/orangejustice/icon.png",
+       "to": "scripts/vi_emotes/rdr/orangejustice/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/pekorap/icon.png",
+       "to": "scripts/vi_emotes/rdr/pekorap/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/phoneitin/icon.png",
+       "to": "scripts/vi_emotes/rdr/phoneitin/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/pinkyup/icon.png",
+       "to": "scripts/vi_emotes/rdr/pinkyup/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/pointandstrut/icon.png",
+       "to": "scripts/vi_emotes/rdr/pointandstrut/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/popularvibe/icon.png",
+       "to": "scripts/vi_emotes/rdr/popularvibe/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/rapmonster/icon.png",
+       "to": "scripts/vi_emotes/rdr/rapmonster/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/realslimshady/icon.png",
+       "to": "scripts/vi_emotes/rdr/realslimshady/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/redred/icon.png",
+       "to": "scripts/vi_emotes/rdr/redred/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/renegade/icon.png",
+       "to": "scripts/vi_emotes/rdr/renegade/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/ringer/icon.png",
+       "to": "scripts/vi_emotes/rdr/ringer/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/rollervibes/icon.png",
+       "to": "scripts/vi_emotes/rdr/rollervibes/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/rollie/icon.png",
+       "to": "scripts/vi_emotes/rdr/rollie/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/sadtrombone/icon.png",
+       "to": "scripts/vi_emotes/rdr/sadtrombone/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/sayso/icon.png",
+       "to": "scripts/vi_emotes/rdr/sayso/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/scenario/icon.png",
+       "to": "scripts/vi_emotes/rdr/scenario/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/shakeit/icon.png",
+       "to": "scripts/vi_emotes/rdr/shakeit/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/shakesplit/icon.png",
+       "to": "scripts/vi_emotes/rdr/shakesplit/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/shebugging/icon.png",
+       "to": "scripts/vi_emotes/rdr/shebugging/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/shediditagain/icon.png",
+       "to": "scripts/vi_emotes/rdr/shediditagain/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/shimmer/icon.png",
+       "to": "scripts/vi_emotes/rdr/shimmer/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/shootdance/icon.png",
+       "to": "scripts/vi_emotes/rdr/shootdance/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/skastraterrestrial/icon.png",
+       "to": "scripts/vi_emotes/rdr/skastraterrestrial/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/skibidi/icon.png",
+       "to": "scripts/vi_emotes/rdr/skibidi/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/slick/icon.png",
+       "to": "scripts/vi_emotes/rdr/slick/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/smoothmoves/icon.png",
+       "to": "scripts/vi_emotes/rdr/smoothmoves/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/snoopswalk/icon.png",
+       "to": "scripts/vi_emotes/rdr/snoopswalk/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/socialclimber/icon.png",
+       "to": "scripts/vi_emotes/rdr/socialclimber/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/spenddat/icon.png",
+       "to": "scripts/vi_emotes/rdr/spenddat/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/springy/icon.png",
+       "to": "scripts/vi_emotes/rdr/springy/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/squashstretch/icon.png",
+       "to": "scripts/vi_emotes/rdr/squashstretch/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/squatkick/icon.png",
+       "to": "scripts/vi_emotes/rdr/squatkick/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/stayafloat/icon.png",
+       "to": "scripts/vi_emotes/rdr/stayafloat/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/stride/icon.png",
+       "to": "scripts/vi_emotes/rdr/stride/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/stuck/icon.png",
+       "to": "scripts/vi_emotes/rdr/stuck/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/summer/icon.png",
+       "to": "scripts/vi_emotes/rdr/summer/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/swipeit/icon.png",
+       "to": "scripts/vi_emotes/rdr/swipeit/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/swolecat/icon.png",
+       "to": "scripts/vi_emotes/rdr/swolecat/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/tacotime/icon.png",
+       "to": "scripts/vi_emotes/rdr/tacotime/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/takethel/icon.png",
+       "to": "scripts/vi_emotes/rdr/takethel/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/technozombie/icon.png",
+       "to": "scripts/vi_emotes/rdr/technozombie/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/themacarena/icon.png",
+       "to": "scripts/vi_emotes/rdr/themacarena/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/thequickstyle/icon.png",
+       "to": "scripts/vi_emotes/rdr/thequickstyle/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/therobot/icon.png",
+       "to": "scripts/vi_emotes/rdr/therobot/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/theworm/icon.png",
+       "to": "scripts/vi_emotes/rdr/theworm/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/tidy/icon.png",
+       "to": "scripts/vi_emotes/rdr/tidy/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/toonystride/icon.png",
+       "to": "scripts/vi_emotes/rdr/toonystride/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/tothebeat/icon.png",
+       "to": "scripts/vi_emotes/rdr/tothebeat/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/trueheart/icon.png",
+       "to": "scripts/vi_emotes/rdr/trueheart/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/tunaktunaktun/icon.png",
+       "to": "scripts/vi_emotes/rdr/tunaktunaktun/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/tvoff/icon.png",
+       "to": "scripts/vi_emotes/rdr/tvoff/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/vibin/icon.png",
+       "to": "scripts/vi_emotes/rdr/vibin/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/walkinpretty/icon.png",
+       "to": "scripts/vi_emotes/rdr/walkinpretty/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/youreawinner/icon.png",
+       "to": "scripts/vi_emotes/rdr/youreawinner/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr/zany/icon.png",
+       "to": "scripts/vi_emotes/rdr/zany/icon.png"
+      },
+      {
+       "from": "scripts/vi_emotes/ui",
+       "to": "scripts/vi_emotes/ui"
+      },
+      {
+       "from": "scripts/vi_emotes/rdr",
+       "to": "assets/rdr"
+      },
+      {
+       "from": "scripts/vi_emotes/poses",
+       "to": "assets/poses"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uno-com-escada",
+   "name": "Uno com Escada",
+   "version": "0.1.0",
+   "author": "PedroRBC (Uno model by ViktorKav)",
+   "category": "Vehicles",
+   "summary": "Every Dinka Blista '85 becomes a white Fiat Uno Mille with a ladder on the roof.",
+   "description": "Replaces the Dinka Blista '85 with the Brazilian classic: a Fiat Uno Mille EP with roof rack, aluminium ladder and straps, working doors, hood and tailgate. F8 delivers one in fleet white in front of you.",
+   "library": "libuno_com_escada.so",
+   "requires": [],
+   "hotkeys": "F8 deliver, Shift+F8 doors/hood/tailgate, Ctrl+F8 ladder boost",
+   "notes": "Third-party prebuilt release. Uno model under PolyForm Noncommercial 1.0.0 (not for commercial use).",
+   "upstream": "https://github.com/PedroRBC/Uno-VI",
+   "prebuilt": {
+    "repo": "PedroRBC/Uno-VI",
+    "tag": "v0.1.0",
+    "asset": "Uno-VI-v0.1.0-PengVIn-linux-x64.tar.gz",
+    "sha256": "b1cfac8a92f9f4a966e3350d8ea8b9313ef3487ae7af64cd92e308b0e074aee0",
+    "size": 8311323
+   }
+  },
+  {
+   "id": "fp-seat-height",
+   "name": "FP Seat Height",
+   "version": "0.1.2",
+   "author": "Katie",
+   "category": "Vehicles",
+   "summary": "Raise, lower or move the first-person driving camera, saved per vehicle model.",
+   "description": "Adjusts the first-person vehicle camera in 1 cm steps, up to 30 cm in each direction, and remembers the setting for each vehicle model. Based on fp-drivecam by reqlay.",
+   "library": "libfp_seat_height.so",
+   "path": "fp-seat-height",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "Right Alt + Page Up/Page Down (height), Home/End (forward/back); pad: RB + RSB + D-pad",
+   "notes": "",
+   "upstream": "https://git.gtahub.st/rafety58/fp-seat-height"
+  },
+  {
+   "id": "mimi-police",
+   "name": "Mimi's Police Overhaul",
+   "version": "0.6.0",
+   "author": "Mimi",
+   "category": "Gameplay",
+   "summary": "Get pulled over for speeding or run, with speed cameras, speed traps, licence points, a radar detector, police radio, stats and achievements.",
+   "description": "Speeding past police gets you pulled over: their patrol car lights up and follows you, so stop and wait for a ticket or a warning, or run and get wanted stars. Speed cameras appear beside highways and print a ticket with a photo when you pass them too fast, and now and then a mobile speed trap sets up on the road ahead. Tickets put points on your licence, which can be suspended, and every fine is kept on a driving record. Stolen cars get flagged when police read the plate. A radar detector beeps as you near cameras and police cars, police radio chatter keeps you posted, and a stats page and 16 achievements track your driving and chases. Also adds an analogue speedometer, a police speed gun reading and a traffic scanner, all set from a pink and blue in-game menu with keyboard and controller support.",
+   "library": "libmimi_police.so",
+   "path": "mimi-police",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "F6 or LB + Left opens the menu; F7 or LB + Right toggles the traffic scanner",
+   "notes": "Camera map icons need VISE installed and switched on; everything else works without it.",
+   "upstream": "https://github.com/Mimiasfff/Mimi-s-Police-Overhaul-PengVIn-Build-",
+   "assets": [
+    {
+     "url": "https://github.com/Mimiasfff/Mimi-s-Police-Overhaul-PengVIn-Build-/archive/df9ac37accc966cf16386bdefef8fe4cbe7591de.zip",
+     "sha256": "3b825b459aa4a8659cde669ad1ed46b3aa91a130c1afe8ed9046929deac0fab1",
+     "size": 1021352,
+     "extract": [
+      {
+       "from": "Mimi-s-Police-Overhaul-PengVIn-Build--df9ac37accc966cf16386bdefef8fe4cbe7591de/scripts/mimi_police",
+       "to": "scripts/mimi_police"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plaza-radio",
+   "name": "Nightwave Plaza Radio",
+   "version": "0.1.4",
+   "author": "Spelo",
+   "category": "Audio",
+   "summary": "Adds Nightwave Plaza (plaza.one) as a radio station streaming its 24/7 vaporwave broadcast.",
+   "description": "Appends Nightwave Plaza as another station in the title's radio wheel without replacing stock stations. Shows the current track and cover artwork on the wheel, uses the normal radio volume slider, and adds a 0.1x-4x playback volume setting under Pause -> Settings -> PengVIn -> Mods.",
+   "library": "libplaza_radio.so",
+   "path": "plaza-radio",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "Select Nightwave Plaza in the vehicle radio wheel",
+   "notes": "Needs ffmpeg and curl on PATH. Streams (128 kbps) only while the station is tuned. Conflicts with Spotify Radio, Non-Stop-Pop, Custom Radio and with VISE mods that add radio stations.",
+   "upstream": "https://git.gtahub.st/Spelo/pengvin-plaza-radio-mod"
+  },
+  {
+   "id": "ytmusic-radio",
+   "name": "YouTube Music Radio",
+   "version": "0.1.3",
+   "author": "Spelo",
+   "category": "Audio",
+   "summary": "Adds YouTube Music Desktop as an additional radio station and redirects its PipeWire audio into the game.",
+   "description": "Appends YouTube Music as another station in the title's radio wheel without replacing stock stations. Redirects YouTube Music Desktop's PipeWire audio into the game, shows the current track and cover artwork, supports wheel previous/next controls, and adds an enable/disable setting under Pause -> Settings -> PengVIn -> Mods.",
+   "library": "libytmusic_radio.so",
+   "path": "ytmusic-radio",
+   "workspace": false,
+   "cxx": true,
+   "requires": [],
+   "hotkeys": "J/X previous, L/B next with the station selected and radio wheel open",
+   "notes": "Requires YouTube Music Desktop (org.mpris.MediaPlayer2.ytmdesktop) running with PipeWire desktop audio, and curl on PATH. Pauses the desktop player while another station is selected. Building needs PipeWire, D-Bus, libcurl and OpenSSL development packages. Conflicts with Spotify Radio, Non-Stop-Pop, Custom Radio, Nubston Radio Manager and with VISE mods that add radio stations.",
+   "upstream": "https://git.gtahub.st/Spelo/pengvin-ytmusic-radio-mod"
+  },
+  {
+   "id": "race-rubberbanding-fix",
+   "name": "Race Rubberbanding Fix",
+   "version": "0.1.0",
+   "author": "Exo",
+   "category": "Gameplay",
+   "summary": "Stops rivals in races from slowing down ahead of you and speeding up behind you, or sets how much they do.",
+   "description": "Replaces the two speed factors the title's race script gives the engine for each rival. Rubberbanding is off as the mod comes: rivals drive at their own pace wherever you are. Switched on, two sliders set how slow a rival far ahead and how fast a rival far behind may go, starting at the title's own 0.50 and 1.20.",
+   "library": "librace_rubberbanding_fix.so",
+   "path": "race-rubberbanding-fix",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "",
+   "notes": "Settings in Pause > Settings > PengVIn > Mods. Made for the title 1.0.2.1; refuses to load on another version.",
+   "upstream": ""
+  },
+  {
+   "id": "district-logos-always",
+   "name": "District Logos Always",
+   "version": "0.1.0",
+   "author": "Spelo, clemthohere",
+   "category": "Gameplay",
+   "summary": "Shows a district's logo each time you enter a different district, not only on first discovery.",
+   "description": "Shows a district's 4-second logo again when you cross into a different district you have already visited, without changing discovery, progression or saves. Same-district re-entry, high speed, cutscenes, menus and a disabled HUD behave as in the unmodified title. A PengVIn port of District Logos by clemtho 1.0 (https://github.com/clemthohere/district-logos-always).",
+   "library": "libdistrict_logos_always.so",
+   "path": "district-logos-always",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "",
+   "notes": "For the Xbox Series X|S 1.0.2.1 title image; leaves other builds unchanged. No in-game settings or hotkeys; enable or disable in the Launcher's Mods tab.",
+   "upstream": "https://git.gtahub.st/Spelo/pengvin-district-logos-always-mod"
+  },
+  {
+   "id": "nubston-radio-manager",
+   "name": "Nubston Radio Manager",
+   "version": "0.2.6",
+   "author": "Cornelius Nubston",
+   "category": "Audio",
+   "summary": "Plays YouTube Music, Spotify or TIDAL from your Linux desktop through the title's radio, following whichever player is playing.",
+   "description": "Appends a station to the title's radio wheel that plays your desktop music: YouTube Music (Pear Desktop), Spotify (the app, spotifyd, ncspot, spotify_player, Psst) or TIDAL (tidal-hifi, High Tide), or the music.youtube.com, open.spotify.com and listen.tidal.com web players in Firefox. Other browser tabs and sites are never paused or routed, and Chromium browsers are ignored because they don't report the page. The station follows whichever player is playing and takes its name, shows the track's cover art, pauses and resumes with the car, and works as a portable radio or on headphones on foot. Only the chosen player's PipeWire audio is redirected into the game, through a private sink; the player is paused while you are tuned away, and its audio is restored when you quit. Optionally adds a second station, Gort's Radio At Home, that plays the MP3, OGG, FLAC, AAC, ALAC and WAV files in ~/Music. Adds a 50-400% volume boost and rebindable controls under Pause -> Settings -> PengVIn -> Mods.",
+   "library": "libnubston_radio_manager.so",
+   "path": "nubston-radio-manager",
+   "workspace": false,
+   "cxx": true,
+   "requires": [],
+   "hotkeys": "L/B next and J/X previous with the radio wheel open; Ctrl+Alt+K play/pause; Ctrl+Shift+H headphones and Ctrl+Shift+P portable radio on foot; Ctrl+Numpad + and Ctrl+Numpad - volume boost (all rebindable)",
+   "notes": "Needs PipeWire (WirePlumber is used when running; without it the mod links the player itself), a D-Bus session bus, glibc 2.35 or later, and curl on PATH for cover art downloads (mod.toml asks for network = true for that alone; Spotify app covers come from its local cache). Building needs a C++20 compiler, pkg-config and the PipeWire, D-Bus and libcurl development packages. Conflicts with Spotify Radio, YouTube Music Radio, Custom Radio, Non-Stop-Pop and VISE mods that add radio stations.",
+   "upstream": "https://app.radicle.xyz/nodes/radicle.gort.dev/rad:z74TqvKzWjnkgZ29cQatmRGjKCVJ"
+  },
+  {
+   "id": "fastermp",
+   "name": "FasterMP",
+   "version": "198 (p11.203)",
+   "author": "FasterMP",
+   "category": "Gameplay",
+   "summary": "Multiplayer for the free-roam world: join FasterMP servers from PengVIn.",
+   "description": "FasterMP's own client, built for PengVIn: the server browser, joining public and private servers, other players and their cars, the console, teleporting to players, Fluxer sign-in, and servers' web pages (phones, menus, HUDs). The title stays offline; a small program beside the mod, fastermp-link, reaches the servers.",
+   "library": "libsixm.so",
+   "requires": [],
+   "hotkeys": "F8 server browser; F9 console (Ctrl+Shift+F8 if F9 is taken)",
+   "notes": "FasterMP's official release. Needs network access for its bundled fastermp-link program. Servers' web pages need WebKitGTK (4.1, or 4.0), which most desktops already have; without it they stay off and everything else works. Voice chat is not tried on PengVIn yet.",
+   "upstream": "https://github.com/traidy2222/FasterMP",
+   "prebuilt": {
+    "repo": "ChouneFox/pengvin-mods-mirror",
+    "tag": "p11.203",
+    "asset": "fastermp-pengvin-linux-x64.tar.gz",
+    "sha256": "263fbf0318cffe7154ab7528c2ab183cb6eb1a820f8e116a49b47c0a7d029015",
+    "size": 14478421
+   }
+  },
+  {
+   "id": "simultaneous-map-camera-bind",
+   "name": "Simultaneous Map & Camera Bind",
+   "version": "0.1.0",
+   "author": "Spelo",
+   "category": "Gameplay",
+   "summary": "Tap View as configured (Map or Camera), and hold View for the other action.",
+   "description": "Keeps the View button's game-configured action on a tap and makes holding View perform the other Map/Camera action. With View set to Map, tap opens the map and hold cycles the camera; with View set to Camera, tap cycles the camera and hold opens the map directly without showing the pause menu. Hold time is configurable and camera cycling includes PengVIn's fourth first-person camera step when enabled.",
+   "library": "libsimultaneous_map_camera_bind.so",
+   "path": "simultaneous-map-camera-bind",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "Uses the View button; hold time is set in Settings > PengVIn > Mods",
+   "notes": "Works with RICO keyboard and mouse controls on or off; custom rebound inputs are not explicitly supported.",
+   "upstream": "https://git.gtahub.st/Spelo/pengvin-simultaneous-map-camera-bind-mod"
+  },
+  {
+   "id": "mission-replay",
+   "name": "Mission & Moments Replay",
+   "version": "1.7.1-pengvin.1",
+   "author": "bwcon, PengVIn port by ajsem",
+   "category": "Gameplay",
+   "summary": "Replay finished story missions, from the start or from a chosen part.",
+   "description": "Adds a replay menu with your finished story and side missions, their parts, recaps and favorites. Saves and achievements are kept before a replay and put back after it, also after a crash.",
+   "library": "libmission_replay.so",
+   "requires": [],
+   "hotkeys": "F5 or LB + left stick click opens the menu",
+   "notes": "Title build 1.0.2.1. Before the first use, make the mission lists from your own copy of the game with tools/get_lists.py (needs Python 3 and vicerpf 0.3.3, see the README). Save by hand in a new slot before a replay, and do not save during it. Asks for network access: new names for mission parts from GitHub, and opening a form in your browser, only when you choose them in the menu.",
+   "upstream": "https://github.com/ajsem1337/vice-mission-replay",
+   "prebuilt": {
+    "repo": "ajsem1337/vice-mission-replay",
+    "tag": "v1.7.1-pengvin.1",
+    "asset": "mission-replay-pengvin.zip",
+    "sha256": "a6144249d10dd25f9134c570e2558e218d93dd1b3ef8960dd7c6b22af289c078",
+    "size": 666767
+   }
+  },
+  {
+   "id": "custom-radio",
+   "name": "Custom Radio",
+   "version": "1.9.4",
+   "author": "kunaiss (PengVIn native port by giritsu)",
+   "category": "Audio",
+   "license": "GPL-3.0-or-later",
+   "summary": "Native PengVIn port of GTA6 Custom Radio: local files, YouTube/YouTube Music/SoundCloud, Plex, Subsonic and streaming apps through the game's radio.",
+   "description": "Adds a Custom station to the GTA VI radio wheel with local music, YouTube and YouTube Music playlists, SoundCloud links, Plex, Subsonic (Navidrome, Gonic) and Spotify/Apple Music/TIDAL sources. Includes the full native settings menu (F2) with mouse support, Queue track picker, crossfade/EQ, live custom station name and logo, source-aware wheel logos and song cover art, HUD/lyrics, controls and game_sound spatial audio. A PengVIn port of GTA6 Custom Radio by kunaiss (https://github.com/kunaiss/GTA-6-Custom-Radio-Station).",
+   "library": "libcustom_radio.so",
+   "path": "custom-radio",
+   "workspace": false,
+   "cxx": true,
+   "requires": [],
+   "hotkeys": "F2 or Pause -> Settings -> PengVIn -> Mods -> Custom Radio; radio wheel source controls (Page Down / Page Up default)",
+   "notes": "Community Linux port of the Windows/VISE mod; some features may behave differently. Needs ffmpeg and curl on PATH for YouTube/YouTube Music/SoundCloud (yt-dlp and Deno are downloaded on first use). network = true is required. Local files, Plex and Subsonic work without YouTube tools. Conflicts with Spotify Radio and with other mods that add or replace radio stations (VISE radio mods, Nightwave Plaza Radio, YouTube Music Radio, Nubston Radio Manager, Non-Stop-Pop). Made for title build 1.0.2.1.",
+   "upstream": "https://github.com/giritsu/custom-radio"
+  },
+  {
+   "id": "fruitbridge-supervisor",
+   "path": "fruitbridge-supervisor",
+   "name": "FruitBridge Supervisor",
+   "version": "0.1.6",
+   "author": "ftaj",
+   "category": "Runtime",
+   "license": "GPL-3.0-or-later",
+   "summary": "Owns the Android provider session for the running PengVIn title.",
+   "description": "Required by FruitBridge. Starts the selected Android provider with PengVIn. Complete the one-time Android setup in the installed README before playing.",
+   "library": "libfruitbridge_supervisor.so",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "notes": "Select this mod or FruitBridge under Installed for the setup instructions. Close PengVIn, open the setup directory and follow INSTALL.md or INSTALL.es.md. After setup, enable all three mods and launch normally.",
+   "hotkeys": "",
+   "upstream": "https://github.com/f-taj/FruitBridge"
+  },
+  {
+   "id": "fruitbridge",
+   "name": "FruitBridge",
+   "version": "0.1.6",
+   "author": "ftaj",
+   "category": "Phone Apps",
+   "summary": "Use a physical or persistent local Android on the native iFruit screen.",
+   "description": "Mirror your USB Android or persistent Virtual Android on iFruit. Experimental. Virtual Android adds a large window that sends your keyboard, mouse and controller to Android, a 3D phone that turns sideways for landscape apps (adapted from Pocket-iOS by FaZeBuns), and very experimental in-game cameras meant for video calls. Includes touch, USB audio, background media controls, adjustable screen brightness and automatic vehicle-radio suppression during Android playback. FruitBridge requires VISE and FruitBridge Supervisor. Follow the one-time setup guide first.",
+   "library": "libfruitbridge.so",
+   "workspace": false,
+   "cxx": true,
+   "requires": [
+    "vise",
+    "fruitbridge-supervisor"
+   ],
+   "hotkeys": "Default keys: Tab / D-pad up: mode menu; 8: touch cursor; 9: rotate Virtual Android; F12: large window with your controls (F12 again, or hold both sticks 4 seconds, to leave); 3 / 4: volume; F5: virtual microphone; 5 / 6 / 7: media. Rebind them in the game's Settings \u2192 PengVIn \u2192 Mods \u2192 FruitBridge.",
+   "notes": "Install the required mods and follow the installed README. Close PengVIn before setup. USB mode needs scrcpy and USB debugging. Virtual mode needs a compatible user-supplied Android image, emulator, ADB, Python and PipeWire. For Fluxer calls, use Fluxer in Chrome inside Android; its app sounds bad on emulators. Configure once, then launch PengVIn normally. When updating, update both FruitBridge components and keep your prepared Android profile.",
+   "upstream": "https://github.com/f-taj/FruitBridge",
+   "path": "fruitbridge",
+   "license": "GPL-3.0-or-later"
+  },
+  {
+   "id": "hoodlum",
+   "name": "Hoodlum",
+   "version": "0.1.2",
+   "author": "mushroom-pope",
+   "category": "Gameplay",
+   "summary": "Put a hoodie's hood up or down from the weapon wheel, like a cap's Wear Style.",
+   "description": "Highlight the outfit slot on the weapon wheel's Items tab and press D-Pad Up or Down (1 or 2 on the keyboard) to put the hood up or down. Uses the game's own Wear Style prompt and saves to your character. Raising the hood takes off hats the game's clothing data says can't be worn under it (a backward cap, a full hat); a forward cap and masks stay on.",
+   "library": "libhoodlum.so",
+   "path": "hoodlum",
+   "workspace": false,
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "D-Pad Up/Down, or 1/2 or Up/Down arrows on the keyboard, with the weapon wheel's outfit slot highlighted",
+   "notes": "Requires PengVIn ABI 1.6 or later. Made for the title 1.0.2.1; turns itself off on another version.",
+   "upstream": ""
+  },
+  {
+   "id": "x3gps",
+   "name": "x3GPS",
+   "version": "0.3.2",
+   "author": "Alexr03, PengVIn port by gw1337",
+   "category": "Gameplay",
+   "summary": "Sensible waypoint GPS routing, road route arrows, and minimap zoom.",
+   "description": "Makes the map's GPS take a sensible route to your waypoint with toggles for wrong-way streets, routing to the better side of your pin, shortest-distance planning (with Default/Smart/Shortest/Legal presets), and highway avoidance. While driving, places the title's own slope-following race chevrons along the road (10 colours, 3\u201310 m spacing, 50\u2013600 m distance, optional pulse) and adds independent minimap zoom on foot and while driving (30%\u2013300%). Changes replan your active route live.",
+   "library": "libx3gps.so",
+   "path": "x3gps",
+   "workspace": false,
+   "cxx": true,
+   "requires": [],
+   "hotkeys": "Home: open/close menu (rebindable in PengVIn Actions); Up/Down: move; Left/Right/Enter: change; Esc/Backspace: close",
+   "notes": "Made for the title 1.0.2.1 on PengVIn ABI 1.6+; standalone (no VISE or ViceHook required). The title provides ~67 road arrows (~320 m at 5 m spacing).",
+   "upstream": "https://github.com/Alexr03/x3GPS",
+   "license": "MIT"
+  },
+  {
+   "id": "ofhorse",
+   "name": "Ofhorse",
+   "version": "1.0.1",
+   "author": "keiranross",
+   "category": "Gameplay",
+   "summary": "Whistle for a horse, climb into the saddle, and ride anywhere at a walk, trot, or gallop.",
+   "description": "Adds horse riding using the title's own horses, walk/trot/gallop gaits, saddle, fitted bridles (in seven sizes), moving reins, mounting/dismounting animations, and rider movement. Press H (D-Pad Left) to call a horse, F (Triangle / Y) to mount or dismount, WASD / Left stick to steer, and hold Shift (Cross / A) to gallop.",
+   "library": "libofhorse.so",
+   "path": "ofhorse",
+   "workspace": false,
+   "cxx": false,
+   "requires": [
+    "vise"
+   ],
+   "hotkeys": "H / D-Pad Left calls a horse; F / Y mounts; Shift / A gallops; P / D-Pad Right swaps riding pose",
+   "notes": "Requires VISE with built-in vise-vfs on PengVIn ABI 1.6+. Targets title 1.0.2.1. Assets (script, tack models, riding animations) are fetched from the official v1.0.0 release.",
+   "upstream": "https://github.com/keiranross/Ofhorse",
+   "license": "GPL-3.0-only",
+   "assets": [
+    {
+     "repo": "keiranross/Ofhorse",
+     "tag": "v1.0.0",
+     "asset": "Ofhorse-1.0.0.zip",
+     "sha256": "81bf6a2e79a08070976c5a4a581ee97b4ae2efca32f98280f107d2c7caa3f4ff",
+     "size": 7741882,
+     "extract": [
+      {
+       "from": "mods/stream/addon",
+       "to": "mods/stream/addon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wheel-bridge",
+   "name": "Wheel Bridge",
+   "version": "0.9.0-beta-linux.3",
+   "author": "maruyamajin (PengVIn port by trevorkinzer)",
+   "category": "Vehicles",
+   "summary": "Racing wheel, pedal, H-shifter and handbrake support with force feedback.",
+   "description": "Drives with a racing wheel through a virtual gamepad, with force feedback, pedal calibration, button mapping, and an optional manual gearbox with clutch and H-shifter. Set up from an in-title menu.",
+   "library": "wheel-bridge.so",
+   "requires": [],
+   "hotkeys": "\\ (backslash) opens the menu; wheel buttons are set there",
+   "notes": "Third-party prebuilt beta, only for title 1.0.2.1. Force feedback can start at full strength: lower Overall strength before driving, especially on MOZA, Fanatec and Turtle Beach, and keep hands clear of the spokes. Needs write access to /dev/uinput; some wheels, pedals and handbrakes also need a driver or udev rule (see upstream). Do not use its manual gearbox together with Manual 6 or Villain-FPS's. Delete a manually added wheel-bridge.so before installing.",
+   "upstream": "https://github.com/trevorkinzer/wheel-bridge",
+   "prebuilt": {
+    "repo": "trevorkinzer/wheel-bridge",
+    "tag": "v0.9.0-beta-linux.3",
+    "asset": "wheel-bridge.so",
+    "sha256": "76633c150875dff650f5b71cdb4a80b5a3786b73064d528c55cbc453fd34cb72",
+    "size": 7739512
+   }
+  },
+  {
+   "id": "skyline",
+   "name": "Skyline",
+   "version": "0.4.1",
+   "author": "IamN4m3l3ss",
+   "category": "Gameplay",
+   "summary": "Mod menu: chams, your own music on the radio wheel, six speedometers.",
+   "description": "Chams: people highlighted through walls, coloured by type, health or whether you can see them. Skyline Station: your own MP3, FLAC and WAV files as a station on the radio wheel, played through the game's own radio audio, with song names and covers on the wheel, folders as playlists and a 10-band EQ. Speedometers: six styles that use the car's real rev limiter and shift point, with turbo, nitro and fuel gauges and your own colours. Also: player, vehicle and combat options, vehicle and weapon spawners, silent aim, hotkeys for any item, themes and Lua scripts.",
+   "library": "skyline.so",
+   "requires": [],
+   "hotkeys": "F9 or RB + D-Pad Right opens the menu; F8 or Y on an item gives it a hotkey",
+   "notes": "Third-party prebuilt release. Music goes in .pengvin/data/skyline/music in the mods folder; each folder in it is a playlist. Skyline Station is added next to the stock stations and to stations other mods add, without replacing any. Chams hook three of the graphics driver's functions in PengVIn's Vulkan tables; the driver's object layout is checked at start and chams stay off if it differs. Game functions are checked byte for byte at start; on another game build the features whose code differs switch off. Lua scripts run in a sandbox (files only in the scripts folder, no programs or native libraries); still, only run scripts you trust. Needs glibc 2.39 or newer and PengVIn mod interface 1.2 or newer.",
+   "upstream": "https://github.com/IamN4m3l3ss/Skyline-Menu",
+   "prebuilt": {
+    "repo": "IamN4m3l3ss/Skyline-Menu",
+    "tag": "v0.4.1",
+    "asset": "Skyline-PengVIn.zip",
+    "sha256": "a8946475ed0c23600588332d064a9bf0e732c6b70380ce4a00a7c6694caa185e",
+    "size": 2748528
+   }
+  }
+ ],
+ "linked": [
+  {
+   "id": "non-stop-pop",
+   "name": "Non-Stop-Pop",
+   "version": "0.2.2",
+   "author": "Atrello",
+   "category": "Audio",
+   "summary": "GTA V's Non-Stop-Pop FM as a station on the radio wheel.",
+   "description": "Adds Non-Stop-Pop FM, with its songs, DJ breaks and station IDs, to the radio wheel next to the other stations. Once installed and switched on it needs no setup.",
+   "library": "libnon_stop_pop.so",
+   "source": "https://github.com/Atrello/non-stop-pop/tree/c52817f4511ced011a3e679ab9b64a1a5de08486",
+   "cxx": true,
+   "requires": [],
+   "hotkeys": "L or B (Circle) on the radio wheel skips to the next clip",
+   "notes": "Conflicts with Spotify Radio and with other mods that add radio stations (Custom Radio, Nubston Radio Manager, Nightwave Plaza Radio, YouTube Music Radio, VISE radio mods). Loads only on title build 1794606036. The station's music, DJ recordings and logo belong to Rockstar Games and the rights holders.",
+   "upstream": "https://github.com/Atrello/non-stop-pop"
+  },
+  {
+   "id": "leonida-map-tracker",
+   "name": "Leonida Map Tracker",
+   "version": "1.32",
+   "author": "Dimouch-Mod",
+   "category": "World",
+   "summary": "Collectible markers on the pause map and the minimap, ticked as you find them.",
+   "description": "Puts every collectible on the pause map and the minimap, and ticks each one off by itself once you find it in the game. N opens its menu, with search and your progress. Settings and progress stay in PengVIn's data folder for the mod.",
+   "library": "libleonida_map_tracker.so",
+   "source": "https://github.com/dimouch-design/Leonida-Map-Tracker/tree/dcadca14e83c8adbb14200e68df0b1c85e7691d6/native-overlay/leonida-map-tracker",
+   "cxx": true,
+   "requires": [],
+   "hotkeys": "N opens the menu",
+   "notes": "Built from the author's repository at the commit this catalog pins; needs a C++ compiler (g++ 12 or later). Asks for network access: an update check with curl, only if you agree to it, and opening links in your browser.",
+   "upstream": "https://github.com/dimouch-design/Leonida-Map-Tracker"
+  },
+  {
+   "id": "stash-bag-capacity",
+   "name": "Stash Bag Capacity",
+   "version": "1.0.0",
+   "author": "gw1337x",
+   "category": "Gameplay",
+   "summary": "Fit more loot in a single stash bag.",
+   "description": "Makes marked bills, jewelry and narcotics take less space in the stash bag. Pick how much from the mod's settings in PengVIn: Vanilla, about 2x, 3x or 5x, Maximum (the default) or Custom. Changes apply while you play. Loot values and drops stay the same.",
+   "library": "libstash_bag_capacity.so",
+   "source": "https://github.com/gw1337x/pengvin-stash-bag/tree/dd3c2352fe909b5b92e4341be30886df9944aa51",
+   "cxx": false,
+   "requires": [],
+   "hotkeys": "",
+   "notes": "Built from the author's repository at the commit this catalog pins. Needs PengVIn ABI 1.6 or later. Works only on title 1.0.2.1 (build 1794606036) and stays inactive on others.",
+   "upstream": "https://github.com/gw1337x/pengvin-stash-bag"
+  },
+  {
+   "id": "brutal-overkill",
+   "name": "Brutal Overkill",
+   "version": "1.1.2",
+   "author": "gw1337x (fork of WinterMeat)",
+   "category": "Gameplay",
+   "summary": "Configurable gore, blunt/pistol-whip protection, seamless kill slow-mo, and Brutal Fistfights.",
+   "description": "Fork of Overkill VI with live PengVIn settings for dismemberment damage thresholds, blunt/pistol-whip protection, seamless kill slow-mo (chance, speed, duration, recovery, cooldown), Brutal Fistfights (damage ramp + reset, sparring mode, tunable hit-stop, progressive facial injuries), and optional ambient corpse retention. Based on Overkill VI 1.3.0 (GPL-3.0).",
+   "library": "libbrutal_overkill.so",
+   "source": "https://github.com/gw1337x/pengvin-brutal-overkill/tree/7038666645d545ed1d883f7fa4488f8a9c33453f",
+   "cxx": true,
+   "requires": [],
+   "hotkeys": "",
+   "notes": "Built from the author's repository at the commit this catalog pins; needs a C++ compiler (g++ 12 or later). Conflicts with Overkill VI (enable one or the other). Works on title 1.0.2.1 (build 1794606036).",
+   "upstream": "https://github.com/gw1337x/pengvin-brutal-overkill"
+  }
+ ]
+}
